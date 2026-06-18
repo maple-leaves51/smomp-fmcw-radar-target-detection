@@ -1,0 +1,35 @@
+# MATLAB autosave, cache, generated binaries, and packaged apps
+*.asv
+*.m~
+*.autosave
+*.mex*
+*.mlappinstall
+*.mltbx
+*.slxc
+*.sfx
+codegen/
+slprj/
+*.prj
+
+# Generated data and results
+*.mat
+*.fig
+*.pdf
+*.png
+*.jpg
+*.jpeg
+*.tif
+*.tiff
+*.gif
+output/
+outputs/
+result/
+results/
+logs/
+
+# Editor and OS metadata
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+desktop.ini
